@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 3464472531
+CRC: 3496455453
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 78575b2c812e6ea80922de93eb96b9f2
+    Hash: eabc888e8601f60226c3df6129fe935b
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 78575b2c812e6ea80922de93eb96b9f2
+    Hash: eabc888e8601f60226c3df6129fe935b
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -66,6 +66,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DarkRizette.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurModern-1.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/AliceMagicalGirl.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/RoundTableModern-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SiegfriedRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GilgameshRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteedBannerSpecial21.png
@@ -82,6 +83,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ZeusRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/HimikoRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MyshaDark.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/RoundTableModern-1.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/TiamatRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/QueenHeartsRegular-2.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Jeanne.png

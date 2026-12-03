@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2404085764
+CRC: 672768399
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 5dc539debaec1eae7bdbd4c2be46add8
+    Hash: 644fd1cd04a171ffc5dbb4e1ff8232ed
   TypeTreeHash:
     serializedVersion: 2
     Hash: aae397dfb03d64cdfbd2e6a73756413c
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 5dc539debaec1eae7bdbd4c2be46add8
+    Hash: 644fd1cd04a171ffc5dbb4e1ff8232ed
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -82,6 +82,7 @@ SerializeReferenceClassIdentifiers:
 Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/RoundTableKnightBride01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/ElminaSwimsuit01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Images/RoundTableModern01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/NovaBlastDragon02.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/CatIdolHalloween01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/KingArthurRegular01.png
@@ -282,6 +283,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/MechaSisterBride01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/BeautyBeastRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/WhiteSnakeGirl01.png
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/RoundTableModern01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/MechaSisterDark01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/CleopatraRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/WhiteKnight01.prefab
@@ -635,8 +637,9 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/SnowWhiteMaid01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/CinderellaSwimsuit01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/SherlockRegular01.png
-- Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/SnowWhiteSwimsuit01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/RoundTableModern01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/RizKouhaiRegular01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/SnowWhiteSwimsuit01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/RizetteCrestbearer01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/KenshinRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/LudmillaBride01.prefab

@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2346650539
+CRC: 1950391452
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 6d895630719e35c075fee7baca9bcfe5
+    Hash: 3db1f5faba92d749825a07a46a55062c
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 6d895630719e35c075fee7baca9bcfe5
+    Hash: 3db1f5faba92d749825a07a46a55062c
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -53,6 +53,7 @@ Assets:
 - Assets/SimulatedAssetBundles/newsimagesbundle/NobunagaRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/MyshaKnight.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/RolotiaSwimsuit.png
+- Assets/SimulatedAssetBundles/newsimagesbundle/RoundTableModern.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/ReiSwimsuit.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/AstridBride.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/RolotiaRegular.png

@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1259666494
+CRC: 3581514927
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: c1355d6557ff8b84a3f23101a64b49a3
+    Hash: 79e8bec0cd49c2dbac5f95e5f5a1c468
   TypeTreeHash:
     serializedVersion: 2
     Hash: c91aaa9a92d672441c782b3b2a57a720
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: c1355d6557ff8b84a3f23101a64b49a3
+    Hash: 79e8bec0cd49c2dbac5f95e5f5a1c468
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -82,8 +82,8 @@ SerializeReferenceClassIdentifiers:
 - AssemblyName: UnityEngine.UI
   ClassName: UnityEngine.UI.SpriteState
 Assets:
-- Assets/SimulatedAssetBundles/loginbonusbundle/Images/November2026.png
-- Assets/SimulatedAssetBundles/loginbonusbundle/Prefabs/November2026.prefab
+- Assets/SimulatedAssetBundles/loginbonusbundle/Images/December2026.png
+- Assets/SimulatedAssetBundles/loginbonusbundle/Prefabs/December2026.prefab
 - Assets/SimulatedAssetBundles/loginbonusbundle/Prefabs/Thanksgiving2026.prefab
 - Assets/SimulatedAssetBundles/loginbonusbundle/Images/Thanksgiving2026.png
 Dependencies:

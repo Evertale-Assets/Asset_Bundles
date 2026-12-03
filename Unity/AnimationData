@@ -1,6 +1,6 @@
 {
   "Version": 23,
-  "Time": 1795109571,
+  "Time": 1795562332,
   "AnimationData": {
     "AnimationData": [
       {
@@ -50756,6 +50756,30 @@
       },
       {
         "config": "default",
+        "attack": "SingleAttackAKingArthurModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "ArthurModernAttack1"
+      },
+      {
+        "config": "default",
+        "attack": "BigSelfBuffAKingArthurModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "ArthurModernEnemyBuff"
+      },
+      {
+        "config": "default",
+        "attack": "SelfBuffAKingArthurModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "ArthurModernallyBuff"
+      },
+      {
+        "config": "default",
+        "attack": "SpecialAttackAKingArthurModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "ArthurModernShot"
+      },
+      {
+        "config": "default",
         "attack": "SingleAttackARoundTableModernBoss",
         "class": "AnimConfig",
         "overrideAttackName": "RoundTableModernFire"
@@ -50918,6 +50942,30 @@
         "sortInFrontOfMeleeTarget": 1,
         "fadeMonsterDelay": 0,
         "fadeMonsterDuration": 3.2
+      },
+      {
+        "config": "default",
+        "attack": "SingleAttackARoundTableModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "RoundTableModernFire"
+      },
+      {
+        "config": "default",
+        "attack": "AllBuffARoundTableModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "RoundTableModernBuff"
+      },
+      {
+        "config": "default",
+        "attack": "BigAttackARoundTableModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "RoundTableModernXSlash"
+      },
+      {
+        "config": "default",
+        "attack": "SpecialAttackARoundTableModern",
+        "class": "AnimConfig",
+        "overrideAttackName": "RoundTableModernSP"
       },
       {
         "config": "default",

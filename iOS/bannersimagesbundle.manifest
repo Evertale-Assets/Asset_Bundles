@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 3496455453
+CRC: 2558878696
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: eabc888e8601f60226c3df6129fe935b
+    Hash: f48496e3a7fb65ef0f05e4fc3a965574
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: eabc888e8601f60226c3df6129fe935b
+    Hash: f48496e3a7fb65ef0f05e4fc3a965574
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -213,6 +213,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/JeanneFusion.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-J.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MusashiRegular.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/MerlinModern.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GokuBride.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElminaBunny.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Crescent.jpg

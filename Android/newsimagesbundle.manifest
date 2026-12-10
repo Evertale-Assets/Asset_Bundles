@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1950391452
+CRC: 3892744374
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 3db1f5faba92d749825a07a46a55062c
+    Hash: b4e82824208bb71d281be68efa4eefee
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 3db1f5faba92d749825a07a46a55062c
+    Hash: b4e82824208bb71d281be68efa4eefee
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -122,6 +122,7 @@ Assets:
 - Assets/SimulatedAssetBundles/newsimagesbundle/LegendFireDragon.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/GenieRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/JeanneBride.png
+- Assets/SimulatedAssetBundles/newsimagesbundle/MerlinModern.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/MordredRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/KaguyahimeRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/Alice.png

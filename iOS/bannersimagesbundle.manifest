@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2558878696
+CRC: 2609255835
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: f48496e3a7fb65ef0f05e4fc3a965574
+    Hash: ed68bf6a8832bfcce7ab95918bfd21b7
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: f48496e3a7fb65ef0f05e4fc3a965574
+    Hash: ed68bf6a8832bfcce7ab95918bfd21b7
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -18,11 +18,11 @@ ClassTypes:
   Script: {instanceID: 0}
 SerializeReferenceClassIdentifiers: []
 Assets:
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-G.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-G.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElfFireSamurai.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MarieAntoinette-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KaguyahimeSwimsuit.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-F.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-F.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/NikeRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KaguyahimeRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SwimsuitLudmilla.png
@@ -69,7 +69,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RoundTableModern-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SiegfriedRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GilgameshRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteedBannerSpecial21.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteedBannerSpecial22.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/VenusRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GoemonRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LudmillaRegular.png
@@ -124,7 +124,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ShannaRidingHood.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/PerryRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GokuRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-B.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-B.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LuBuDark.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CleopatraRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DeadlyVampire.png
@@ -203,15 +203,15 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MechaSisterSwimsuit.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/FreyaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LegendFireDragon.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-E.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-E.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/HokusaiRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/VictoriaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GothGirl.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MasamuneRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-A.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-A.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurModern-2.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/JeanneFusion.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-J.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-J.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MusashiRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MerlinModern.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GokuBride.png
@@ -219,7 +219,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Crescent.jpg
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KongmingRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LudmillaChristmas.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-H.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-H.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LuciferRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RolotiaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CatIdolGirl.png
@@ -256,14 +256,14 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/YandereMaidDark.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurSwimsuit.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RolotiaDark.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-C.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-C.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/AnastasiaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CowGirl.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-D.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-D.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/FreyaNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LokiRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ArsenalRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial21-I.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-I.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Cyrus.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KojiroRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GalahadRegular.png

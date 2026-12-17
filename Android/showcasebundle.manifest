@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 3225174872
+CRC: 3228046799
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: d6ed1fb31fdb94708443c8e55be4edc7
+    Hash: 53b4b1253f05734f31f2d5c6ab1495ba
   TypeTreeHash:
     serializedVersion: 2
     Hash: deb61b10c067b9a87159dc379864087e
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: d6ed1fb31fdb94708443c8e55be4edc7
+    Hash: 53b4b1253f05734f31f2d5c6ab1495ba
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -91,7 +91,7 @@ Assets:
 - Assets/SimulatedAssetBundles/showcasebundle/BeginnerSpecial2ShowcaseBanner.prefab
 - Assets/SimulatedAssetBundles/showcasebundle/GenericGachaShowcaseBannerV1.prefab
 - Assets/SimulatedAssetBundles/showcasebundle/GenericGachaShowcaseBanner.prefab
-- Assets/SimulatedAssetBundles/showcasebundle/ShowcaseBannerSpecial21.prefab
+- Assets/SimulatedAssetBundles/showcasebundle/ShowcaseBannerSpecial22.prefab
 - Assets/SimulatedAssetBundles/showcasebundle/GenericGachaShowcaseBannerV2.prefab
 Dependencies:
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/act0

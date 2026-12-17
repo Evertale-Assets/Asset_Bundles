@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 414715485
+CRC: 4011997564
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 9a1d52c1b6e42967d2a6b7f2f262116c
+    Hash: 932fab58e4c925b9de2bccc608c5be94
   TypeTreeHash:
     serializedVersion: 2
     Hash: c990a2b55039fabd29c27a2fe31881c2
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 9a1d52c1b6e42967d2a6b7f2f262116c
+    Hash: 932fab58e4c925b9de2bccc608c5be94
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -151,40 +151,40 @@ SerializeReferenceClassIdentifiers:
   ClassName: UnityEngine.UI.Toggle/ToggleEvent
 Assets:
 - Assets/SimulatedAssetBundles/bannersbundle/HorizontalLayoutGachaBanner.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21i.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22i.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/ChineseTradGauranteeTextPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/change.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericGachaPrefab.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21a.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22a.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/SafeToCompress/ClassicBannerNew.png
 - Assets/SimulatedAssetBundles/bannersbundle/GenericFinalBeginnerGachaFeatureBanner.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21h.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21f.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22h.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22f.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/FrenchGauranteeTextPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/PortraitsData.asset
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21g.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/SafeToCompress/ShowcaseSSRGuaranteedBannerSpecial21.png
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22g.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/SafeToCompress/ShowcaseSSRGuaranteedBannerSpecial22.png
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/ChineseSimpGauranteeTextPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/JapaneseGauranteeTextPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/EnglishGauranteeTextPrefab.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/hbFeatureBannerSpecial21.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/hbFeatureBannerSpecial22.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericPickupGachaPrefabV1.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/ItalianGauranteeTextPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericFinalBeginnerGachaPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericPickupGachaPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/SafeToCompress/RegularFriendBannerNew.png
 - Assets/SimulatedAssetBundles/bannersbundle/GenericPickupGachaPrefabV2.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21e.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22e.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericGachaFeatureBannerV2.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21c.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22c.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericGachaFeatureBannerV1.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21b.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22b.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/ClaimGachaChest.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/KoreanGauranteeTextPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/RegularFriendGachaPrefabNew.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaFeatureBannerhbbeginnersp2Variant.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/SafeToCompress/TutorialGacha/TutorialGacha.png
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21d.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22d.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericBeginnerGachaPrefab.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/beginnersp2GachaPrefabNewNoVid.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/newyearsp2Gacha/SafeToCompress/newyearsp2.png
@@ -194,7 +194,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersbundle/GenericBeginnerGachaFeatureBanner.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/SafeToCompress/TutorialGacha/TutorialGachaPicker.png
 - Assets/SimulatedAssetBundles/bannersbundle/GaraunteeText/GermanGauranteeTextPrefab.prefab
-- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial21j.prefab
+- Assets/SimulatedAssetBundles/bannersbundle/BeginnerGachaFest/GachaPrefabspecial22j.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GenericGachaFeatureBanner.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/HorizontalLayoutGachaBannerAnniverary.prefab
 - Assets/SimulatedAssetBundles/bannersbundle/GachaFeatureBanner.prefab

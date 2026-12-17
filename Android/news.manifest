@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 653012963
+CRC: 2389555218
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 93c4efd3612c7a4a8c7be09b8fd0e59f
+    Hash: d369216e1a0fd1220c0b086efe1b9553
   TypeTreeHash:
     serializedVersion: 2
     Hash: 159385876cad224afa88e69a5f050957
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 93c4efd3612c7a4a8c7be09b8fd0e59f
+    Hash: d369216e1a0fd1220c0b086efe1b9553
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -95,7 +95,7 @@ Assets:
 - Assets/SimulatedAssetBundles/news/hba11livenewsBannerVariant.prefab
 - Assets/SimulatedAssetBundles/news/GenericGachaNewsPrefab.prefab
 - Assets/SimulatedAssetBundles/news/NewsFeedCollection.json
-- Assets/SimulatedAssetBundles/news/hbNewsBannerSpecial21.prefab
+- Assets/SimulatedAssetBundles/news/hbNewsBannerSpecial22.prefab
 - Assets/SimulatedAssetBundles/news/GenericGachaNewsPrefabV1.prefab
 - Assets/SimulatedAssetBundles/news/GenericGachaNewsPrefabV2.prefab
 - Assets/SimulatedAssetBundles/news/hbbeginnerspecial2newsBannerExpendedVariant.prefab

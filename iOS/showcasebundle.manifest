@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 488759364
+CRC: 494253779
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: f60dc80f785cff4251d8996d16a3cb3a
+    Hash: 768006c9f9ed5a4b269dd0e5cb23dfb4
   TypeTreeHash:
     serializedVersion: 2
     Hash: deb61b10c067b9a87159dc379864087e
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: f60dc80f785cff4251d8996d16a3cb3a
+    Hash: 768006c9f9ed5a4b269dd0e5cb23dfb4
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -91,7 +91,7 @@ Assets:
 - Assets/SimulatedAssetBundles/showcasebundle/BeginnerSpecial2ShowcaseBanner.prefab
 - Assets/SimulatedAssetBundles/showcasebundle/GenericGachaShowcaseBannerV1.prefab
 - Assets/SimulatedAssetBundles/showcasebundle/GenericGachaShowcaseBanner.prefab
-- Assets/SimulatedAssetBundles/showcasebundle/ShowcaseBannerSpecial21.prefab
+- Assets/SimulatedAssetBundles/showcasebundle/ShowcaseBannerSpecial22.prefab
 - Assets/SimulatedAssetBundles/showcasebundle/GenericGachaShowcaseBannerV2.prefab
 Dependencies:
 - /Users/ryankelley/wkspaces/Evertale2022LTS/RPGEngine/AssetBundles/iOS/act0

@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1466697047
+CRC: 587250616
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: d072c620b3709c19dd624d0485d79584
+    Hash: 00d444cd4aa4b014109d1f0930c40e9e
   TypeTreeHash:
     serializedVersion: 2
-    Hash: d2da9518166493b78cbcc7bfe39000a2
+    Hash: b00dee80747b1566795a89ccea74a3d1
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: d072c620b3709c19dd624d0485d79584
+    Hash: 00d444cd4aa4b014109d1f0930c40e9e
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -24,10 +24,6 @@ ClassTypes:
   Script: {instanceID: 0}
 - Class: 83
   Script: {instanceID: 0}
-- Class: 114
-  Script: {fileID: 11500000, guid: 297fa12157f0e0d4da1645f195ce540c, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: e43f16603f0147c48911b2e3781ed20a, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
 - Class: 114
@@ -57,9 +53,13 @@ ClassTypes:
 - Class: 114
   Script: {fileID: 11500000, guid: e0bdaaf45568c9e4ea808d88a695e591, type: 3}
 - Class: 114
+  Script: {fileID: 11500000, guid: 297fa12157f0e0d4da1645f195ce540c, type: 3}
+- Class: 114
   Script: {fileID: 11500000, guid: 0d9ba1e22c978a24081fc8d47578f2fa, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: cdf378788a219cf438bae9c94835b950, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e43f16603f0147c48911b2e3781ed20a, type: 3}
 - Class: 114
   Script: {fileID: 11500000, guid: 886de74ccab693f4e8e51692de18cca5, type: 3}
 - Class: 114
@@ -149,10 +149,13 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatRockDrop.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitShy.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/Prefabs/LordBonnettTachie.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle08D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/ChatScenes/OtohimeEventONE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/KimonoBlackLordBonnettTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AstridSwimsuitTsun.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatRyuguCastle.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg01D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Images/BGUnderSea.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapONE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle01D1.prefab
@@ -162,18 +165,23 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatBubbleOtohime.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/Prefabs/FornaxosTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapbattle02D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFirebattle03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Images/SafeToCompress/ChatBackground/BGVillageGeneral.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg03D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitSigh.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry08D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitCommand.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/AntaresSurprised.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFireexstg07D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg08D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AdenaSurprise.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg02D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventEIGHT.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/AntaresShy.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatRoseCharge.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/Prefabs/AntaresTachie.prefab
@@ -182,22 +190,27 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitGrit.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatDarkAliceChargeLoop.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettWhiteBase.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AdenaSmug.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFireexstg08D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFireexstg02D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Images/BGRyuguCastle.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapFOUR.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/CrescentSneeze.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettBase.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFireexstg01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AdenaSerious.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry04D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/PirateB.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapTWO.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/Prefabs/RobertTachie.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapEIGHT.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg08D1.prefab
@@ -206,8 +219,11 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatAurolaFlash.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettSurprised.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle04D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatDanceFishFoot.mat
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AstridSwimsuitSurprise.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/EsmaAngry.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/DargarossaSerious.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettBlackBase.png
@@ -215,9 +231,12 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/Prefabs/PirateBTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatRyuguCastle.mat
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg10D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitSerious.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFirebattle03D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatScenes/SwimWeapTWO.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Images/SafeToCompress/ChatBackground/BGShip.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatScenes/SwimWeapONE.prefab
@@ -226,7 +245,9 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AdenaHappy.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AdenaHappyBlush.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFirebattle01D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventTEN.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/Prefabs/CrescentTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/BanditFemale.png
@@ -244,6 +265,7 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettBlackAngry.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestry05D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFireexstg04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Images/SafeToCompress/ChatBackground/BGMountainNight.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapFIVE.prefab
@@ -258,7 +280,11 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatTentacleAttack.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle10D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle01D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle06D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventSIX.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg09D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/AntaresConfused.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapSEVEN.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapbattle01D1.prefab
@@ -266,6 +292,7 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatScenes/SwimWeapTHREE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFireexstg04D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestry01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitBase.png
@@ -278,9 +305,11 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitEating.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitConfused.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventSEVEN.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/FornaxosSerious.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitSurprise.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg06D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AstridSwimsuitSerious.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg06D1.prefab
@@ -291,7 +320,9 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatDarkAliceAttack.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestry10D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatOtohimeAttack.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg10D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapexstg05D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventONE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapTHREE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatDarkAliceCharge.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/RobertSurprise.png
@@ -299,10 +330,12 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFireexstg07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettSmile.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/ChatScenes/OtohimeEventFOUR.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFirebattle04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitBlush.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/ChatScenes/OtohimeEventTWO.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/CrescentHappy.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg10D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFirebattle05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/ChatScenes/OtohimeEventTHREE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFirebattle02D1.prefab
@@ -313,10 +346,13 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg08D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/DanceFishHead.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGFEs/swimweapbattle02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/AntaresHappy.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFirebattle02D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstry03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Images/SafeToCompress/ChatBackground/BGShipUnderDeck.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AstridSwimsuitSad.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg07D1.prefab
@@ -327,16 +363,19 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/Prefabs/AdenaTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Images/SafeToCompress/ChatBackground/BGShipIsland.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg05D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventFOUR.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/ChatDanceFishHead.mat
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestry09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettBlackSurprised.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapbattle01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/ChatScenes/OtohimeEventFIVE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg08D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventNINE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFireexstg09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/EsmaSmile.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/Prefabs/EsmaTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatScenes/LegendFireDragonWeapSIX.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/EsmaSurprise.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettAngry.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/ChatActors/ImagesTachie/AntaresSmile.png
@@ -350,18 +389,25 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Prefabs/DanceFishFoot.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitSmile.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettBlackSerious.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattleexstg09D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattleexstg01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFireexstg03D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/KimonoWhiteLordBonnettTachie.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFirebattle05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Images/BGCaveCrater.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LudmillaSwimsuitHappy.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventFIVE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/AstridSwimsuitSmile.png
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGFEs/odindarkstrybattle04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFirebattle07D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg08D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Images/BGRyuguCorridor.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg04D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventTWO.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/ChatScenes/OdinDarkEventTHREE.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFireexstg05D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/EsmaSerious.png
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/RobertSmug.png
@@ -370,10 +416,12 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestry07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGFEs/otohimestrybattle07D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestryexstg04D1.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/LordBonnett/LordBonnettBlackSmile.png
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGFEs/LegendFirebattle04D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/Battles/BattleGroups/Encounterotohimestry06D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe202402otohimestry/ChatScenes/OtohimeEventEIGHT.prefab
+- Assets/SimulatedAssetBundles/eventsbundle6/oe202612odindarkstry/Battles/BattleGroups/Encounterodindarkstryexstg02D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/Battles/BattleGroups/Encounterswimweapexstg01D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/03201909legendfiredragonweap/Battles/BattleGroups/EncounterLegendFireexstg08D1.prefab
 - Assets/SimulatedAssetBundles/eventsbundle6/oe201908SwimWeap/ChatActors/ImagesTachie/DargarossaAngry.png
@@ -391,6 +439,7 @@ Dependencies:
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/battleeffectsbundle1
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/battleeffectsbundle2
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle10
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle11
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle12
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle13
@@ -398,14 +447,22 @@ Dependencies:
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle15
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle16
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle17
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle18
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle19
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle20
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle4
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle7
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle8
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/eventsbundle9
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/gacharewards
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/onlineact11
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/onlineact4
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/onlineact5
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/onlinearc1
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/prefabs
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/startupbundle
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/tachiebundle
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/tachiebundle2
+- C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/tachiebundle3
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/tachiebundle5
 - C:/Users/Admin/Documents/Plastic/New folder/RPGEngine/AssetBundles/Android/tachiebundle6

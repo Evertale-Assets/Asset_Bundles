@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2738182239
+CRC: 3176031768
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 26e6614dd1d61b0187a4134c7f32c0cc
+    Hash: b15b3b0c8f5cada3e5cb55906cc6a025
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 26e6614dd1d61b0187a4134c7f32c0cc
+    Hash: b15b3b0c8f5cada3e5cb55906cc6a025
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -115,6 +115,7 @@ Assets:
 - Assets/SimulatedAssetBundles/newsimagesbundle/RizetteNew.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/Kirin.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/XiaoLiRegular.png
+- Assets/SimulatedAssetBundles/newsimagesbundle/FafnirRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/WhiteSnakeGirlDark.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/CherryBlossom.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/MasamuneRegular.png
@@ -156,6 +157,7 @@ Assets:
 - Assets/SimulatedAssetBundles/newsimagesbundle/RolotiaNew.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/ArsenalRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/WhiteSnakeGirl.png
+- Assets/SimulatedAssetBundles/newsimagesbundle/OdinDark.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/FreyaRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/PeachGirlRegular.png
 - Assets/SimulatedAssetBundles/newsimagesbundle/ZeusRegular.png

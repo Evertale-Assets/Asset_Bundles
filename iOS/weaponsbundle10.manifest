@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2140080343
+CRC: 3987828288
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: ea3a5b4ff89a64908ba53bdf6e59f18c
+    Hash: c76bad8f83068ea900af2304a9a7bf7e
   TypeTreeHash:
     serializedVersion: 2
     Hash: be378099e0915b557ea2892c9bf32306
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: ea3a5b4ff89a64908ba53bdf6e59f18c
+    Hash: c76bad8f83068ea900af2304a9a7bf7e
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -50,9 +50,14 @@ Assets:
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/ArsenalSword01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/CupidMace01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/KeyClockStaff03.prefab
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/FafnirGreatAxe03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/ArsenalSword01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/OdinDarkSpear01.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernLancelotSword01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/OdinDarkSpear02.prefab
+- Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/OdinDarkSpear01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/ModernMerlinStaff01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/FafnirGreatAxe02.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/Placeholder.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ArsenalSword02.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/CupidMace02.prefab
@@ -65,31 +70,38 @@ Assets:
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernMerlinStaff03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/ModernMerlinStaff01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/ModernLancelotSword01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/OdinDarkSpear01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/ChessHeartsGreatAxe01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/FafnirGreatAxe01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ChessHeartsGreatAxe01.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/KeyClockStaff01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/KeyClockStaff02.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/MarieAntoinetteAxe01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/FafnirGreatAxe01.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/MarieAntoinetteAxe03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/CupidMace01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/GalahadMace01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernMerlinStaff02.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernArthurGreatSword01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/ModernArthurGreatSword01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/OdinDarkSpear01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/CupidMace01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/FafnirGreatAxe01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/CupidMace03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernLancelotSword02.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ChessHeartsGreatAxe01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernArthurGreatSword03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ArsenalSword01.png
-- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/MarieAntoinetteAxe01.png
-- Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/ChessHeartsGreatAxe01.png
-- Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/KeyClockStaff01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernArthurGreatSword01.prefab
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/MarieAntoinetteAxe01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/BattleImages/KeyClockStaff01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/ChessHeartsGreatAxe01.png
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/GalahadMace03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ChessHeartsGreatAxe03.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ArsenalSword01.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/GalahadMace01.prefab
 - Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/ModernMerlinStaff01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/WeaponPortraitsBundleDNC/FafnirGreatAxe01.png
+- Assets/SimulatedAssetBundles/weaponsbundle10/LargeWeaponPortraits/OdinDarkSpear03.prefab
 Dependencies:
 - /Users/ryankelley/wkspaces/Evertale2022LTS/RPGEngine/AssetBundles/iOS/weaponsbundle9

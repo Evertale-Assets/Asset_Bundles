@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2682624786
+CRC: 3223278282
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: f66220248769264fd7c9bccdf217bad5
+    Hash: 6d8358eaff0b65689e4c201a8bd018c6
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: f66220248769264fd7c9bccdf217bad5
+    Hash: 6d8358eaff0b65689e4c201a8bd018c6
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -36,6 +36,7 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbuttonsimages/ikemenstry.png
 - Assets/SimulatedAssetBundles/eventsbuttonsimages/zorostry.png
 - Assets/SimulatedAssetBundles/eventsbuttonsimages/gokudarkstry.png
+- Assets/SimulatedAssetBundles/eventsbuttonsimages/odindarkstry.png
 - Assets/SimulatedAssetBundles/eventsbuttonsimages/otohimestry.png
 - Assets/SimulatedAssetBundles/eventsbuttonsimages/drizstry.png
 - Assets/SimulatedAssetBundles/eventsbuttonsimages/elizabethstry.png

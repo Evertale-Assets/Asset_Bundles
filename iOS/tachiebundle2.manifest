@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1204143854
+CRC: 377344063
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 7cb51ec762623be11ebef0ce1a674152
+    Hash: e054c7ce6e8f9ebde5f56766a66e2d4b
   TypeTreeHash:
     serializedVersion: 2
     Hash: 5692913a0a273cf9f662752f76812957
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 7cb51ec762623be11ebef0ce1a674152
+    Hash: e054c7ce6e8f9ebde5f56766a66e2d4b
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -54,13 +54,17 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimClosedEyesSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteSigh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaClosedEyesSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosBigSurpriesed.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalWah.png
-- Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalHehHappy.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirHappySmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalLoudly.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHappyCry.png
+- Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalHehHappy.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHappySmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MarySweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeUnpleasant.png
@@ -70,6 +74,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioHeh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/GigantArthurSwim.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildGrin.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LutherCloseupTachie/LutherCloseup.png
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSadSmile.png
@@ -81,9 +86,11 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerAMobScared.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/MoriTachie/MoriBase.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirSigh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyAHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurellePossessed.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleWimpleTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletFace/ClariceBalletHah.png
@@ -92,12 +99,13 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimGigantTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleWimpleBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareHurt.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordScared.png
-- Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/YoungRolotiaDarkTachie/YoungRolotiaDarkFace/YoungRolotiaDarkIrritate.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresBalletConfused.png
+- Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/YoungRolotiaDarkTachie/YoungRolotiaDarkFace/YoungRolotiaDarkIrritate.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordScared.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyATachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KittenTachie/KittenMeow.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranAfraid.png
@@ -109,9 +117,10 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleFatherTachie/GyurelleFatherBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleFatherTachie/GyurelleFatherSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSad.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaSurprisedOpen.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherBase.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaSurprisedOpen.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaDarkHurtTachie/OssiaDarkHurtTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosUpset.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurBase.png
@@ -121,11 +130,13 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryConcidering.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresSchoolSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/UndeadMoobTachie/UndeadMobNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildExcited.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyRedTachie/FairyRedCrazy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresBalletShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareCryingHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/RolotiaDarkTachie/RolotiaDarkFace/RolotiaDarkLookaway.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurBleedingHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoBagClosedEyes.png
@@ -136,9 +147,9 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieGrin.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimHurt.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirExcited.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteSerlousSleep.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordCry.png
-- Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaRacequeenTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlATachie/VillageGirlAKimonoTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosRelax.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/NanamiTachie/NanamiSad.png
@@ -148,6 +159,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieWhistleSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GigantGenieTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaRacequeenTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/UndeadMoobTachie/UndeadMobScream.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernSmile.png
@@ -155,30 +167,38 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaHurtTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresBalletShouting.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkHappyBlush.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranColdShouting.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildCrying.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KotoneTachie/KotoneSleepy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresSchoolHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaPout.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHuh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaScared.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/KannaTachie/KannaNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoBagScared.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildWeap.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KotoneTachie/KotoneTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirBlushAngry.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/CharlotteTachie/CharlotteClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerABase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryPanic.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresSchoolClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaRacequeenSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSmirk.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSmileBlush.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlATachie/VillageGirlAMobSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresSchoolSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieGlitterExcited.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranTroubled.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareBase.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalPanic.png
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/UndeadMoobTachie/UndeadMobTachie.prefab
@@ -188,8 +208,9 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinFace/LupinTongueWink.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherTachie.prefab
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaHurt.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildWah.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KotoneTachie/KotoneHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherPossessed.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleHornBase.png
@@ -228,10 +249,13 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythHurtSweatdrops.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinBase.png
-- Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingSerious.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkStareSweat.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryLookAway.png
+- Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimFace/ArthurSwimHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/NanamiTachie/NanamiShouting.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkNormalOpen.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimSigh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/Lamp/Lamp.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurDarkTachie/ArthurDarkClosedEyes.png
@@ -241,15 +265,18 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyBlackTachie/FairyBlackIrritated.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/NanamiTachie/NanamiNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoBagIrritated.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirCheeky.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalRelax.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresSchoolShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimHuh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyBlackTachie/FairyBlackBlush.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurDarkTachie/ArthurDarkSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoBagSadSmile.png
@@ -260,6 +287,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaSadSmileSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LudmillaBalletTachie/LudmillaBalletFace/LudmillaBalletNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildPanic.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleHornGloveBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleGloveTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoBagCry.png
@@ -276,6 +304,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerAMob.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleBlush.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioHappy.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleSerious.png
@@ -287,38 +316,40 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurSadSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KotoneTachie/KotoneSad.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaColdSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/KannaTachie/KannaSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalNotice.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranSmile.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiTachie.prefab
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaColdSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/RolotiaDarkTachie/RolotiaDarkFace/RolotiaDarkColdShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleFatherTachie/GyurelleFatherHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosSigh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresBalletHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/NorzaBike.png
-- Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/RizetteCar.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/MoriTachie/MoriHeh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryBleeding.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerAAngry.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyBlackTachie/FairyBlackShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinFace/LupinCaution.png
+- Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/RizetteCar.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlATachie/VillageGirlAMobGrit.png
-- Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioNormal.png
-- Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadSurprised.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlHornTachie/VillageGirlHornMobGrit.png
+- Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenAngry.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyBlackTachie/FairyBlackTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkLookaway.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleFatherTachie/GyurelleFatherTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaNormalSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LudmillaBalletTachie/LudmillaBalletBase.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherSurprised.png
@@ -329,6 +360,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/MoriTachie/MoriSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieWhistle.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaSneer.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosSerious.png
@@ -340,6 +372,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinFace/LupinNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurBleedingSerious.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSighSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletFace/ClariceBalletSerious.png
@@ -347,6 +380,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/YoungRolotiaDarkTachie/YoungRolotiaDarkBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaClosedEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/GigantArthurSwimBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurTachie.prefab
@@ -354,6 +388,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LudmillaBalletTachie/LudmillaBalletFace/LudmillaBalletSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyRedTachie/FairyRedHeh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaOnBikeTachie/LudmillaOnBikeMoveRightTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherCrazySmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleFatherTachie/GyurelleFatherSerious.png
@@ -365,10 +400,10 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurDarkTachie/ArthurDarkBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlHornTachie/VillageGirlHornSerious.png
-- Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteDespair.png
-- Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/FinnCar.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingPale.png
+- Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/FinnCar.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/KannaTachie/KannaSerious.png
+- Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteDespair.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaSyringeTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareHehTangue.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernHappy.png
@@ -377,21 +412,27 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/ElminaCarTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythAngry.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinFace/LupinExcitingTongue.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirLaugh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernSerious.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletFace/ClariceBalletUpset.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/ChronosBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/KannaTachie/KannaSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/MoriTachie/MoriSad.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleFatherTachie/GyurelleFatherUpset.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeAwkward.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaSigh.png
-- Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranDeadpan.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSour.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyRedTachie/FairyRedNaughty.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranDeadpan.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiClosedEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletFace/ClariceBalletShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenSadSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadSadSmile.png
@@ -418,6 +459,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimFace/AthurSwimStare.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleClosedEyesCrying.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteSadSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingEat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranColdHappyMad.png
@@ -426,6 +468,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/ElminaCar.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalHappyWink.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaHurtShouting.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyBSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosExcited.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenHeh.png
@@ -475,6 +518,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimFace/ArthurNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosHappySmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/YoungRolotiaDarkTachie/YoungRolotiaDarkFace/YoungRolotiaDarkSmirk.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirSadSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimScream.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlHornTachie/VillageGirlHornMobSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranSadSmile.png
@@ -498,6 +542,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletFace/ClariceBalletExcited.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareLookaway.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/PurpleDragon/PurpleDragon02Base.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHehSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareHappySmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimExcited.png
@@ -508,6 +553,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaOnBikeTachie/LudmillaOnBikeTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildPossessed.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranColdHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenSadExcited.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/YoungRolotiaDarkTachie/YoungRolotiaDarkFace/YoungRolotiaDarkHehHappy.png
@@ -531,13 +577,15 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingConsider.png
-- Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinFace/LupinSeriousEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirEvilSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimFace/ArthurSwimWink.png
+- Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/LupinTachie/LupinFace/LupinSeriousEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/KannaTachie/KannaRelief.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosIrritate.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KittenTachie/KittenTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalWeap.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyBHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenClosedEyes.png
@@ -551,6 +599,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaHurtBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaRacequeenSad.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildEmbarrassed.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyBlackTachie/FairyBlackSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythSmile.png
@@ -567,6 +616,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryConcideringSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresBalletSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaRacequeenSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranWeapSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteBleeding.png
@@ -575,8 +625,8 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimFace/ArthurSwimSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteTachie.prefab
-- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurShouting.png
+- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioBlushHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryBleedingSmile.png
@@ -603,6 +653,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleWimpleGloveBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuSadSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/PurpleDragon/PurpleDragon03Tachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteGrit.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteHurt.png
@@ -610,9 +661,9 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTutuTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyBBlush.png
-- Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyBHeh.png
-- Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyBHeh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoBagNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieGlitterShouting.png
@@ -636,6 +687,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/MoriOnBike/MoriOnBike.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaNoSwordSurprised.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirIrritate.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranColdWeapGrit.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/KongmingTachie/KongmingFace/KongmingSuperShock.png
@@ -696,8 +748,11 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyBSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/GyurelleCarTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareLookawayPout.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythSadSweatdrops.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/ArsenalTachie/ArsenalFace/ArsenalHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlATachie/VillageGirlABase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleMotherTachie/GyurelleMotherSmile.png
@@ -705,12 +760,16 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteHappyOpen.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyABase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteBleedingSmile.png
-- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/DeformedCrystal/DeformedCrystalTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewTroubled.png
-- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerASerious.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/CharlotteTachie/CharlotteHurt.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSmileSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ArthurSwimEventTachie/ArthurSwimFace/ArthurSwimClosedEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerASerious.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkClosedEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/DeformedCrystal/DeformedCrystalTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/CharlotteTachie/CharlotteHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaHeh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClarePout.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimSad.png
@@ -718,12 +777,16 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/MaleVillagerTachie/MaleVillagerAScared.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimHehHappy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeBase.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/KannaTachie/KannaClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiIrritated.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSmirkComicalPout.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSadSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/RolotiaDarkTachie/RolotiaDarkFace/RolotiaDarkSmile.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkClosedEyesSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/CharlotteTachie/CharlotteShouting.png
@@ -734,6 +797,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/RizetteCarTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirCry.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleWimpleGloveTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewSwordBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyWhiteTachie/FairyWhiteCrying.png
@@ -766,23 +830,28 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyRedTachie/FairyRedSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranHappyPink.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/VillageGirlHornTachie/VillageGirlHornTachie.prefab
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkHeh.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurHurtBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteWah.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/SayaTachie/SayaSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranCryingShouting.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/OdinDarkTachie/OdinDarkFace/OdinDarkHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioBlushWink.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernClosedEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildCheeky.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/ClariceRaceQueenTachie/ClariceRaceQueenClosedEyesSad.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurIrritated.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranFace/FranSadLookaway.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/TornPlushTachie/TornPlushTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernConfused.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildShockSweat.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresSchoolCrying.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/ChronosTachie/Chronos/ChronosHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaShouting.png
@@ -793,9 +862,9 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MaryClosedEyes.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimLookAway.png
+- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/DeformedCrystal/DeformedCrystal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythNormalSweatdrops.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurDarkTachie/ArthurDarkShouting.png
-- Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/DeformedCrystal/DeformedCrystal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/AstridNewStoryTachie/AstridNewTachie/AstridNewShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KotoneTachie/KotoneShouting.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/GalahadTachie/GalahadFace/GalahadComplain.png
@@ -808,9 +877,11 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurDarkTachie/AthurCutin.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/CinderellaSwimTachie/CinderellaSwimFace/CinderellaSwimExcitedSmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/NikeTachie/NikeFace/NikeShySmile.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/GenieTachie/GenieFace/GenieShock.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/Car/KaduCar.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildHungry.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/ClariceBalletTachie/ClariceBalletFace/ClariceBalletIrritate.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/CharlotteTachie/CharlotteTachie.prefab
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/RaythTachie/RaythBase.png
@@ -823,16 +894,20 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/BalletLady/BalletLadyBFace/BalletLadyASerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteHappySmile.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernNormal.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/BrunhildTachie/BrunhildFace/BrunhildShy.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/MaryTachie/MaryFace/MarySurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioFace/PinocchioSadOpen.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/AntaresModernTachie/AntaresModernNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/PinocchioTachie/PinocchioBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/victoriastryTachie/VictoriaTachie/VictoriaFace/VictoriaPanic.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirSmirk.png
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSleep.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirAngry.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirPout.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/OssiaTachie/OssiaHurtSneer.png
-- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaIrritated.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/ArthurTachie/ArthurSuperBloodHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/ChronosStryTachie/RolotiaDarkTachie/RolotiaDarkFace/RolotiaDarkColdEyes.png
+- Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/ReinaTachie/ReinaIrritated.png
 - Assets/SimulatedAssetBundles/tachiebundle2/KingArthurStoryTachie/FairyBlackTachie/FairyBlackBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/NanamiTachie/NanamiSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/YandereRacequeenStoryTachie/LudmillaRacequeenTachie/LudmillaRacequeenNormal.png
@@ -840,6 +915,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiebundle2/PinocchioStoryTachie/ClareTachie/ClareFace/ClareSerious.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/KittenTachie/KittenNormal.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GyurelleStoryTachie/GyurelleTachie/GyurelleBase.png
+- Assets/SimulatedAssetBundles/tachiebundle2/DarkOdinStoryTachie/FafnirTachie/FafnirFace/FafnirHurt.png
 - Assets/SimulatedAssetBundles/tachiebundle2/FrankensteinStoryTachie/FrankensteinTachie/FranBase.png
 - Assets/SimulatedAssetBundles/tachiebundle2/GalahadEventTachie/AntoinetteTachie/AntoinetteFace/AntoinetteSurprised.png
 - Assets/SimulatedAssetBundles/tachiebundle2/SchoolgirlStory Tachie/HibikiTachie/HibikiSerious.png

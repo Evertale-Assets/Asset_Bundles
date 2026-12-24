@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 592868620
+CRC: 447447622
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: ad1bd0c149b135d22ed2ce64e4d9380e
+    Hash: 97e301326853c9d6d213129bf3ca412c
   TypeTreeHash:
     serializedVersion: 2
     Hash: aae397dfb03d64cdfbd2e6a73756413c
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: ad1bd0c149b135d22ed2ce64e4d9380e
+    Hash: 97e301326853c9d6d213129bf3ca412c
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -81,6 +81,7 @@ SerializeReferenceClassIdentifiers:
   ClassName: UnityEngine.UI.SpriteState
 Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/RoundTableKnightBride01.png
+- Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/OdinDark01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/ElminaSwimsuit01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/RoundTableModern01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/NovaBlastDragon02.prefab
@@ -153,6 +154,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/SnowWhiteSwimsuit01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/AstridNew01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/CrossSwordKnight01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Images/OdinDark01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/RolotiaRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/VenusRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/GilgameshRegular01.prefab
@@ -462,6 +464,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/ButterflyLady01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/CallenBride01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/EarthGoddess01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/OdinDark01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/Cyrus01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/NagiRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/DraculaRegular01.png
@@ -569,9 +572,9 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/MyshaKnight01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/MusashiRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/LegendFireDragon01.png
-- Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/GoldAppleGirl01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/VanHelsingRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/Theo01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/GoldAppleGirl01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/LudmillaBride01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/Ossia01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/CrossSwordKnight01.prefab
@@ -655,6 +658,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/Elmina01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/RoundTableKnightBride01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/IbarahimeRegular01.png
+- Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/FafnirRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/YandereMaidSwimsuit01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/NagiRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/CupidRegular01.prefab
@@ -747,6 +751,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/JeanneDark01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/TwinGodRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/MechaSisterBand01.prefab
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/FafnirRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Prefabs/NovaBlastDragon02.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/SatanRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/TheoRegular01.prefab
@@ -791,6 +796,7 @@ Assets:
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/CherryBlossom01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/GenieRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/KaguyahimeDark01.png
+- Assets/SimulatedAssetBundles/tachiessrbundle1/Images/FafnirRegular01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/Images/IkemenSamurai01.png
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/ZoroRegular01.prefab
 - Assets/SimulatedAssetBundles/tachiessrbundle1/MainMenuPrefabs/WashingtonRegular01.prefab

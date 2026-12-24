@@ -1,22 +1,552 @@
 ManifestFileVersion: 0
-CRC: 3165056865
+CRC: 3111711330
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: de82ea91be3f28dc1015a5d5ee9d1732
+    Hash: 2fda31530950c7de1013a210f7a48f6c
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 767148d2cba1a92a15442f2b767884c0
+    Hash: 8520d482fda89643311d4d727c8d2ba8
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: de82ea91be3f28dc1015a5d5ee9d1732
+    Hash: 2fda31530950c7de1013a210f7a48f6c
 HashAppended: 0
 ClassTypes:
 - Class: 1
   Script: {instanceID: 0}
 - Class: 4
   Script: {instanceID: 0}
-SerializeReferenceClassIdentifiers: []
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86710e43de46f6f4bac7c8e50813a599, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d247ba06193faa74d9335f5481b2b56c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 51be57be677098f4a96877fc9d4d986c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 58274e41e20c1504e900d7b4b15d007c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
 Assets:
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/010.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/017.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/014.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/050.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/025.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/043.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/016.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/032.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/006.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/039.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/BrunhildRegular02.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/048.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/003.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/007.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/045.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/016.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/017.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/011.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/035.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/020.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally_FafnirRegular01_Ally.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/025.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/033.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/032.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/038.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/049.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/013.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/006.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/031.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/044.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/047.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/004.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/011.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/032.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/004.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/013.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/036.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/043.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally2.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/045.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/035.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/011.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/040.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/BrunhildRegularBoss03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/016.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/012.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/OdinDark01.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/FafnirRegular02.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/005.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/021.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/014.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/FafnirRegular03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/037.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/027.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/035.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/015.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/038.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/009.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/020.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/034.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/043.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/001.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/FafnirRegular03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/007.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/028.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/031.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegularBoss03_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/BrunhildRegular02.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/025.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/027.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/039.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/022.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/006.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegularBoss01_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/013.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/029.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/015.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/042.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/042.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/008.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/FafnirRegular01.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/005.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/023.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/014.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/043.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally_FafnirRegular02_Ally2.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/005.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/046.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/033.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegularBoss03_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/049.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/026.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/023.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/001.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/026.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy_FafnirRegular03_Enemy2.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/003.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/039.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy2.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/027.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/FafnirRegularBoss01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/029.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/037.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/022.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/039.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/011.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/OdinDark03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/031.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/001.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Enemy_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/002.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/022.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Ally_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/040.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/044.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally_FafnirRegular03_Ally.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/OdinDarkBoss03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/OdinDark03.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/023.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/025.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/024.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/038.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/030.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/011.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/OdinDark02.png
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/Placeholder.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/012.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/004.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/023.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/042.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/012.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/008.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegularBoss01_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/017.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/021.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Enemy_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/047.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/033.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/019.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/044.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/045.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/040.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/020.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/019.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/033.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/041.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/015.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/009.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/021.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/014.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/050.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/040.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/004.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Enemy_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/042.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy_FafnirRegular01_Enemy2.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally2.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/002.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/042.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/023.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/027.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/024.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/013.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/034.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/042.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/047.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/041.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/049.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/009.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/037.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/041.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/033.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/005.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Enemy_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/034.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/039.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/OdinDark01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/048.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/037.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/OdinDark02.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/033.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy_FafnirRegular01_Enemy.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/021.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/021.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/047.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/007.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/040.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/008.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/009.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/001.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/034.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/044.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/FafnirRegular02.png
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/FafnirRegular02.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/BrunhildRegular01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/039.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/035.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/018.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDarkBoss03_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/015.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/036.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/049.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Enemy_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/037.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Ally_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/020.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/014.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/046.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/034.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/003.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/022.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/021.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/046.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/020.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/037.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/007.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/010.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/035.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/BrunhildRegular01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/019.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/030.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy2.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/002.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/007.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/050.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/029.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/006.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/045.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/025.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/FafnirRegular01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/018.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/015.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/049.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/026.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/017.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/032.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/OdinDark02.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/029.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/009.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/045.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/030.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/036.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/013.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/Placeholder.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/038.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/011.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/BrunhildRegular02.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/008.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Ally_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/008.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy_FafnirRegular03_Enemy.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/041.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/018.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/003.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/031.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/024.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/018.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/FafnirRegular01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/010.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/FafnirRegular03.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/006.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/020.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/018.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/026.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/035.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/BrunhildRegular03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy_FafnirRegular02_Enemy.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/048.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/004.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/036.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/047.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/010.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/031.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/024.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/031.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark02/OdinDark02_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/003.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Enemy.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/013.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/017.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Ally_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/001.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/009.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally_FafnirRegular02_Ally.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Ally.atlas.txt
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/BrunhildRegularBoss01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/050.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/010.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/006.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/028.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Enemy_FafnirRegular02_Enemy2.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/046.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/018.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/044.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/049.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/047.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/026.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDarkBoss01_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/043.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/012.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/027.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/017.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/048.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/048.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/045.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/029.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/026.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/050.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/OdinDarkBoss01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/032.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/029.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/044.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/008.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/002.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/005.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/028.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/024.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/BrunhildRegular03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/012.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Ally_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/016.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/016.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/001.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/028.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/010.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/030.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/028.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular01/BrunhildRegular01_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/007.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/030.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/028.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/019.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/OdinDark01.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/Placeholder.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/015.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/025.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/046.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/BrunhildRegular03.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular02/FafnirRegular02_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/046.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally_FafnirRegular03_Ally2.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/036.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/038.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/022.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/OdinDark03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/022.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy2.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/040.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/036.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/024.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Enemy_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/SmallMonsterPortraits/FafnirRegularBoss03.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/041.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03_Enemy.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/027.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Enemy_Atlas.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally_FafnirRegular01_Ally2.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Ally_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/034.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular03/BrunhildRegular03_Enemy.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/023.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/LargeMonsterPortraits/BrunhildRegular01.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/002.wav
 - Assets/SimulatedAssetBundles/monsterbundle23/Placeholder.prefab
-Dependencies: []
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/050.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Enemy_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/004.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Ally_SkeletonData.asset
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/002.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03_Ally.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark03/OdinDark03_Ally.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/Placeholder.prefab
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegular/005.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/019.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/003.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/014.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/038.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/OdinDark01/OdinDark01_Enemy.skel.bytes
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/BrunhildRegular02/BrunhildRegular02_Ally_Material.mat
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular03/FafnirRegular03_Ally.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/019.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDark/041.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/OdinDarkBoss/030.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Spine/FafnirRegular01/FafnirRegular01_Ally2.png
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegularBoss/032.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/016.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/BrunhildRegular/012.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/043.wav
+- Assets/SimulatedAssetBundles/monsterbundle23/Voice/FafnirRegularBoss/048.wav
+Dependencies:
+- /Users/ryankelley/wkspaces/Evertale2022LTS/RPGEngine/AssetBundles/iOS/core
+- /Users/ryankelley/wkspaces/Evertale2022LTS/RPGEngine/AssetBundles/iOS/generalatlas
+- /Users/ryankelley/wkspaces/Evertale2022LTS/RPGEngine/AssetBundles/iOS/monsterbundle0

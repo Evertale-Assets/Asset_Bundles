@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2609255835
+CRC: 3428937120
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: ed68bf6a8832bfcce7ab95918bfd21b7
+    Hash: f6f067acce47c8f88cf66933cf77958f
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: ed68bf6a8832bfcce7ab95918bfd21b7
+    Hash: f6f067acce47c8f88cf66933cf77958f
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -20,7 +20,6 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-G.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElfFireSamurai.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/MarieAntoinette-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KaguyahimeSwimsuit.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-F.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/NikeRegular.png
@@ -60,13 +59,12 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElminaSwimsuit.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/WhiteSnakeGirl.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GyurelleRegular.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/OdinDark-1.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DarkAstrid.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/AstridRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CallenDragon.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DarkRizette.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurModern-1.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/AliceMagicalGirl.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/RoundTableModern-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SiegfriedRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GilgameshRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteedBannerSpecial22.png
@@ -76,16 +74,14 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LuBuRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/OtohimeRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CatIdolHalloween.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurModern-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/NewYearRolotia.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RizetteSwimsuit.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/Kirin.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ZeusRegular.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/Kirin.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/HimikoRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MyshaDark.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/RoundTableModern-1.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/RoundTableModern.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/TiamatRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/QueenHeartsRegular-2.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Jeanne.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/WhiteSnakeGirlDark.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GoldAppleGirl.png
@@ -101,7 +97,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/BlueSeaSerpent.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DarkRizetteChristmas.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElmKouhaiRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/MarieAntoinette-2.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/MarieAntoinette.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SilverHairBerserker.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElizabethRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SnowWhite.png
@@ -109,6 +105,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/HijikataRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ButterflyLady.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ChopinRegular.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/OdinDark-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CrossSwordKnight.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElminaNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/IceWitch.png
@@ -129,7 +126,6 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CleopatraRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DeadlyVampire.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/FrankensteinRegular.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/MarieAntoinette-1.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MerlinRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/WashingtonRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ElminaRegular.png
@@ -145,7 +141,6 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CerberusRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/EarthKaiju.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/FinnCrestbearer.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/QueenHeartsRegular-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ThorRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RizetteNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RizKouhaiRegular.png
@@ -156,7 +151,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RyomaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/AntaresRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Kisara.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/AliceNew-1.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/AliceNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/LudmillaDarkNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/TristanRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KirinGirlRegular.png
@@ -185,7 +180,6 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SwimsuitAstrid.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RolotiaNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/NovablastDragon.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/AliceNew-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CinderellaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MyshaKnight.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/UnicornRegular.png
@@ -195,6 +189,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/RapunzelRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/OniSchoolDark.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CthulhuGirlRegular.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/FafnirRegular-1.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MyshaIdolGirl.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/NorzaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/Arga.png
@@ -209,7 +204,7 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/GothGirl.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MasamuneRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-A.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurModern-2.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurModern.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/JeanneFusion.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SSRGuaranteeBannerSpecial22-J.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MusashiRegular.png
@@ -246,12 +241,13 @@ Assets:
 - Assets/SimulatedAssetBundles/bannersimagesbundle/JeanneBride.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MyshaRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/SnowWhiteSwimsuit.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/FafnirRegular-0.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/ReiRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KaguyahimeDark.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/CallenRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/MechaSisterNew.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/DarkAstridNewYear.png
-- Assets/SimulatedAssetBundles/bannersimagesbundle/QueenHeartsRegular-1.png
+- Assets/SimulatedAssetBundles/bannersimagesbundle/QueenHeartsRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/NagiRegular.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/YandereMaidDark.png
 - Assets/SimulatedAssetBundles/bannersimagesbundle/KingArthurSwimsuit.png

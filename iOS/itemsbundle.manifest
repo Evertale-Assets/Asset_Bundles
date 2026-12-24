@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1236566990
+CRC: 2221670755
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: ee10ec353e1df45d3d5fcc24a2a07a79
+    Hash: f2265f3f5c624324ddb09bb5f433523c
   TypeTreeHash:
     serializedVersion: 2
     Hash: 033fafe2c9f6c610c3a734393882fd4c
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: ee10ec353e1df45d3d5fcc24a2a07a79
+    Hash: f2265f3f5c624324ddb09bb5f433523c
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -155,6 +155,7 @@ Assets:
 - Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/coinbridestry.png
 - Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/evohourglasshigh.png
 - Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/evoapplelow.png
+- Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/coinodindarkstry.png
 - Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/coinkaguyastry.png
 - Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/conquestchest2.png
 - Assets/SimulatedAssetBundles/itemsbundle/ItemsAtlasDNC/evoflowerlow.png

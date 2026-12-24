@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 4049879758
+CRC: 2160043761
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: a52ff9e7796b96beca258444ddd609a5
+    Hash: 52b35d2d5ad87f5cfc70f3c516977992
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: a52ff9e7796b96beca258444ddd609a5
+    Hash: 52b35d2d5ad87f5cfc70f3c516977992
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -33,6 +33,7 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsnewsimages/yrizstry.png
 - Assets/SimulatedAssetBundles/eventsnewsimages/merlinmodernstry.png
 - Assets/SimulatedAssetBundles/eventsnewsimages/kingarthurstry.png
+- Assets/SimulatedAssetBundles/eventsnewsimages/odindarkstry.png
 - Assets/SimulatedAssetBundles/eventsnewsimages/drizstry.png
 - Assets/SimulatedAssetBundles/eventsnewsimages/mechasisterbridestry.png
 - Assets/SimulatedAssetBundles/eventsnewsimages/nobunagastry.png

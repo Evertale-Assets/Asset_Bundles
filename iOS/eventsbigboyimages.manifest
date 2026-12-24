@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 2638060294
+CRC: 961100100
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 4549054335d08b900c49fa8c16a3e108
+    Hash: 58fb9bbc8b6bbeb401d034d95d6e2eb8
   TypeTreeHash:
     serializedVersion: 2
     Hash: 2d8df09e698f722ada1caa03d3413830
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 4549054335d08b900c49fa8c16a3e108
+    Hash: 58fb9bbc8b6bbeb401d034d95d6e2eb8
 HashAppended: 0
 ClassTypes:
 - Class: 28
@@ -29,7 +29,7 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbigboyimages/desertflostry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/reiswimstry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/drizetteswimstry.png
-- Assets/SimulatedAssetBundles/eventsbigboyimages/xiaolistry.png
+- Assets/SimulatedAssetBundles/eventsbigboyimages/odindarkstry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/drizstry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/musashistry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/goemonstry.png
@@ -56,6 +56,7 @@ Assets:
 - Assets/SimulatedAssetBundles/eventsbigboyimages/ikemenstry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/crescentstry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/mermaidstry.png
+- Assets/SimulatedAssetBundles/eventsbigboyimages/xiaolistry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/cleopatrastry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/swimstry.png
 - Assets/SimulatedAssetBundles/eventsbigboyimages/merlinmodernstry.png
